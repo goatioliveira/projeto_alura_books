@@ -1,0 +1,12 @@
+@import url(./header.css);
+
+:root {
+    --cor-de-fundo: #EBECEE;
+    --branco: #FFFFFF;
+    --cor-fonte-secundaria: #EB9B00;
+    --cor-fundo-pesquisa: #
+}
+
+body {
+    background-color: var(--cor-de-fundo);
+}
